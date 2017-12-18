@@ -1,4 +1,4 @@
-Welcome to the patsqldatafactory wiki!
+Die Links für die Downloads:
 
 
 [Lab Beschreibung](https://blogs.msdn.microsoft.com/microsoftrservertigerteam/2016/09/27/loan-classification-using-sql-server-2016-r-services/)
